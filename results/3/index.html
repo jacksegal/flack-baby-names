@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Round 3 Results</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600&display=swap">
+<style>
+:root {
+  --bg: #f7f2ec; --ink: #27211d; --muted: #776b61; --line: #e6dccf;
+  --yes: #2f7a55; --yes-soft: #e2efe6; --no: #b0432d;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1b1815; --ink: #f2ebe3; --muted: #a99d92; --line: #3a332d;
+    --yes: #7cc99d; --yes-soft: #1f3328; --no: #ec8a74;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 17px/1.4 "Figtree", ui-sans-serif, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+main { max-width: 480px; margin: 0 auto; padding: 40px 16px 56px; }
+h1, tbody th { font-family: "Young Serif", ui-serif, Georgia, serif; font-weight: 400; }
+h1 { font-size: 2.1rem; line-height: 1.15; margin: 0 0 20px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: center; }
+th:first-child { text-align: left; }
+thead th { font-size: .9rem; font-weight: 600; color: var(--muted); }
+tbody th { font-size: 1.2rem; }
+td { width: 28%; font-size: 1.35rem; font-weight: 600; line-height: 1; }
+.yes { color: var(--yes); }
+.no { color: var(--no); }
+.both { background: var(--yes-soft); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Round 3 results</h1>
+  <table>
+    <thead>
+      <tr><th scope="col">Name</th><th scope="col">Jack</th><th scope="col">Floss</th></tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">Mira</th><td class="no"><span role="img" aria-label="No">✗</span></td><td class="no"><span role="img" aria-label="No">✗</span></td></tr>
+      <tr class="both"><th scope="row">Zadie</th><td class="yes"><span role="img" aria-label="Yes">✓</span></td><td class="yes"><span role="img" aria-label="Yes">✓</span></td></tr>
+      <tr class="both"><th scope="row">Maeve</th><td class="yes"><span role="img" aria-label="Yes">✓</span></td><td class="yes"><span role="img" aria-label="Yes">✓</span></td></tr>
+      <tr><th scope="row">Mary</th><td class="no"><span role="img" aria-label="No">✗</span></td><td class="no"><span role="img" aria-label="No">✗</span></td></tr>
+      <tr><th scope="row">Etta</th><td class="no"><span role="img" aria-label="No">✗</span></td><td class="no"><span role="img" aria-label="No">✗</span></td></tr>
+      <tr><th scope="row">Neta</th><td class="no"><span role="img" aria-label="No">✗</span></td><td class="no"><span role="img" aria-label="No">✗</span></td></tr>
+      <tr><th scope="row">Olive</th><td class="yes"><span role="img" aria-label="Yes">✓</span></td><td class="no"><span role="img" aria-label="No">✗</span></td></tr>
+      <tr class="both"><th scope="row">Nina</th><td class="yes"><span role="img" aria-label="Yes">✓</span></td><td class="yes"><span role="img" aria-label="Yes">✓</span></td></tr>
+      <tr><th scope="row">Lena</th><td class="yes"><span role="img" aria-label="Yes">✓</span></td><td class="no"><span role="img" aria-label="No">✗</span></td></tr>
+      <tr><th scope="row">Eloise</th><td class="no"><span role="img" aria-label="No">✗</span></td><td class="yes"><span role="img" aria-label="Yes">✓</span></td></tr>
+      <tr><th scope="row">Edie</th><td class="no"><span role="img" aria-label="No">✗</span></td><td class="no"><span role="img" aria-label="No">✗</span></td></tr>
+      <tr><th scope="row">Berry</th><td class="yes"><span role="img" aria-label="Yes">✓</span></td><td class="no"><span role="img" aria-label="No">✗</span></td></tr>
+      <tr><th scope="row">Lottie</th><td class="yes"><span role="img" aria-label="Yes">✓</span></td><td class="no"><span role="img" aria-label="No">✗</span></td></tr>
+    </tbody>
+  </table>
+</main>
+</body>
+</html>
